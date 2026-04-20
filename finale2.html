@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <title>Fine</title>
+  </head>
+
+  <script>
+    let visite = localStorage.getItem("visite");
+
+    if (!visite) {
+      localStorage.setItem("visite", 1);
+    } else {
+      localStorage.setItem("visite", parseInt(visite) + 1);
+    }
+  </script>
+  <body>
+    <strong><h1>Oh no! Hai perso!</h1></strong>
+
+    <img
+      src="https://i.pinimg.com/736x/ce/e2/6f/cee26fc8ae7a57f0ece5844dfe35c4ce.jpg"
+      alt="Game Over"
+      width="700"
+      height="700"
+      style="display: block; margin: 0 auto"
+    />
+
+    <a href="index.html">
+      <button>Ricomincia</button>
+    </a>
+  </body>
+</html>

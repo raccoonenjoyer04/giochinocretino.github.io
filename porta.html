@@ -1,0 +1,33 @@
+<script>
+let visite = localStorage.getItem("visite");
+
+if (!visite) {
+    localStorage.setItem("visite", 1);
+} else {
+    localStorage.setItem("visite", parseInt(visite) + 1);
+}
+</script>
+<head><link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"></head>
+<body>
+
+<h2>Ti avvicini alla porta e guardi dallo spioncino </h2>
+
+<p>Non riconosci questa persona. Eppure...</p>
+<p>Provi un fortissimo impulso di girare la maniglia, ma ti trattieni all'ultimo secondo, ricomponendoti.
+    <br><em>“Chi è?”</em></br></p>
+<p>La figura dall'altra parte della porta sembra esitare per un attimo, poi risponde con una voce che ti è stranamente familiare, ma che non riesci a identificare.</p>
+</p> 
+<br>Ti dice che è un amico di famiglia, e che i tuoi genitori lo hanno mandato a controllare se stavi bene. <br>Ti dice anche che è lì per consegnarti un pacco, e che è molto importante che tu lo prenda.</p>
+<p>Ti sembra strano, ma non riesci a capire perché. <br>
+
+<a href="finale1.html">
+    <button>Torna a sederti</button>
+</a>
+
+<a href="finale2.html">
+    <button>Apri la porta</button>
+</a>
+
+</body>
+</html>

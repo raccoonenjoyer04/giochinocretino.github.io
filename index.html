@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+<head><link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Casa</title>
+    <p id="segreto"></p>
+
+<script>
+let visite = localStorage.getItem("visite");
+
+if (visite > 3) {
+    document.getElementById("segreto").innerHTML =
+        "<a href='segreto.html'><button>...?</button></a>";
+}
+</script>
+</head>
+<body><p><br>È una tranquilla giornata di Aprile. Il cielo è terso, e il sole filtra attraverso le finestre.
+</br>Tua madre ti ha sorriso, dicendo che tornerà presto e di non preoccuparti. <br>Dopotutto lei e papà devono solo andare a fare la spesa, e tu sei abbastanza grande da stare da sola per qualche ora.
+</br>Tuo padre ha controllato due volte che tutte le finestre fossero chiuse: è sempre stato un po' paranoico.</p>
+<p><em>“Non aprire a nessuno, tesoro.”</em></p>
+
+<br>Adesso se ne sono andati, e la casa è vuota. <br>È la prima volta che ti lasciano sola, quindi hai un certo timore.</br>
+Dovresti proprio fare qualcosa per rilassarti, o almeno distrarti un po'. <br>Il divano sembra molto comodo...</br></p> 
+
+<a href="stanza.html">
+    <button>Siediti</button>
+</a>
+
+</body>
+</html>

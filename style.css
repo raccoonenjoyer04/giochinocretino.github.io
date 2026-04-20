@@ -1,0 +1,193 @@
+/* ========================================
+   1. RESET BASE
+   
+   Azzeriamo margin e padding di default
+   per avere pieno controllo dello spazio
+   ======================================== */
+
+body {
+  /* Resetta tutti i margini */
+  margin: 0;
+  
+  /* Resetta tutti i padding */
+  padding: 0;
+  
+  /* Sfondo nero assoluto (#0a0a0a) */
+  background-color: #0a0a0a;
+  
+  /* Testo color beige/grigio chiaro */
+  color: #e8e6e3;
+  
+  /* Font monospaced tipico retrò */
+  font-family: "Courier New", monospace;
+  
+  /* Centra il testo al centro della pagina */
+  text-align: center;
+}
+
+/* ========================================
+   2. CONTENITORE 
+   
+   Usa Flexbox per centrare tutto verticalmente
+   e orizzontalmente sulla pagina
+   Justify-content: center centra verticalmente
+   Flex-direction: column impila gli elementi
+   Min-height: 100vh riempie l'intero viewport
+   ======================================== */
+
+body {
+  /* Abilita il layout */
+  display: flex;
+  
+  /* Impila gli elementi verticalmente */
+  flex-direction: column;
+  
+  /* Centra gli elementi al centro della pagina */
+  justify-content: center;
+  
+  /* Altezza minima: coprire tutto lo schermo */
+  min-height: 100vh;
+}
+
+/* ========================================
+   3. TITOLI (H1, H2, H3)
+   
+   Color: #b30000 = rosso scuro 
+   Letter-spacing: 2px = spaziatura 
+   Text-shadow: effetto luminoso intorno il testo
+   Rgba(179, 0, 0, 0.7) = rosso con trasparenza
+   ======================================== */
+
+h1, h2 {
+  /* Colore rosso scuro */
+  color: #b30000;
+  
+  /* Aumenta lo spazio tra le lettere */
+  letter-spacing: 2px;
+  
+  /* Aggiunge un alone luminoso di rosso attorno */
+  text-shadow: 0 0 8px rgba(179, 0, 0, 0.7);
+}
+
+/* ========================================
+   4. TESTO - PARAGRAFI
+   
+   Max-width: 600px = non troppo largo (leggibile)
+   Margin: 10px auto = centra il testo
+   Line-height: 1.6 = spazio tra righe per leggibilità
+   Font-size: 16px = dimensione 
+   ======================================== */
+
+p {
+  /* Larghezza massima per non sfiancare gli occhi */
+  max-width: 600px;
+  
+  /* Centra il paragrafo */
+  margin: 10px auto;
+  
+  /* Spazio tra le righe di testo */
+  line-height: 1.6;
+  
+  /* Dimensione font standard */
+  font-size: 16px;
+}
+
+/* ========================================
+   5. BOTTONI - STILE 
+   
+   Background: transparent = no sfondo di base
+   Color: #b30000 = stesso rosso scuro del tema
+   Border: 1px solid = sottile bordo rosso
+   Padding: 10px 20px = spazio interno
+   Cursor: pointer = cambia cursore su hover
+   Transition: all 0.3s ease = animazione 
+   ======================================== */
+
+button {
+  /* No sfondo, solo bordo */
+  background-color: transparent;
+  
+  /* Colore testo rosso scuro */
+  color: #b30000;
+  
+  /* Bordo sottile rosso */
+  border: 1px solid #b30000;
+  
+  /* Spazio interno del bottone */
+  padding: 10px 20px;
+  
+  /* Spazio tra bottoni */
+  margin: 10px;
+  
+  /* Cambio del cursore su hover */
+  cursor: pointer;
+  
+  /* Font monospaced come il resto */
+  font-family: monospace;
+  
+  /* Animazione smooth per hover/active */
+  transition: all 0.3s ease;
+}
+
+/* ========================================
+   6. HOVER DEI BOTTONI 
+   
+   Quando il mouse passa sul bottone:
+   Background cambia a rosso pieno (#b30000)
+   Il testo diventa nero (#0a0a0a)
+   Box-shadow crea un alone luminoso rosso
+   ======================================== */
+
+button:hover {
+  /* Riempie di rosso lo sfondo */
+  background-color: #b30000;
+  
+  /* Testo diventa nero */
+  color: #0a0a0a;
+  
+  /* Crea un alone rosso luminoso attorno */
+  box-shadow: 0 0 10px rgba(179, 0, 0, 0.8);
+}
+
+/* ========================================
+   7. LINK 
+   
+   Text-decoration: none = rimuove sottolineatura
+   I link di default non mi piacevano
+   ======================================== */
+
+a {
+  /* Rimuove la sottolineatura di default */
+  text-decoration: none;
+}
+
+/* ========================================
+   8. EFFETTO LUCE 
+   
+   Usa ::before per creare un layer ulteriore
+   Position: fixed = rimane fisso mentre scrolli
+   Radial-gradient: crea una luce dal centro
+   Pointer-events: none = non interferisce con click
+   ======================================== */
+
+body::before {
+  /* Pseudo elemento invisibile */
+  content: "";
+  
+  /* Fissa alla finestra */
+  position: fixed;
+  
+  /* Posiziona dall'alto a sinistra */
+  top: 0;
+  left: 0;
+  
+  /* Copre tutto lo schermo */
+  width: 100%;
+  height: 100%;
+  
+  /* Crea un gradiente radiale: chiaro al centro, scuro ai bordi */
+  background: radial-gradient(circle at center, transparent 40%, rgba(0,0,0,0.8));
+  
+  /* Non interferisce con i click */
+  pointer-events: none;
+}
